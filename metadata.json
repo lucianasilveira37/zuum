@@ -1,0 +1,6 @@
+{
+  "name": "ZUUM — Mobilidade Urbana Elétrica",
+  "description": "Sua cidade. Seu ritmo. Seu ZUUM. Plataforma inteligente de aluguel de patinetes elétricos e painel operacional.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
