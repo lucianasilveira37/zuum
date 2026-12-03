@@ -210,11 +210,11 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
 
         {/* Right Column: Visual Showcase + Transparent Pricing Strip */}
         <div className="lg:col-span-6 flex flex-col gap-5">
-          <div className="relative rounded-3xl overflow-hidden bg-zinc-900 flex-1 min-h-[300px] lg:min-h-[420px]">
+         <div className="relative rounded-3xl overflow-hidden bg-zinc-950 flex-1 min-h-[300px] lg:min-h-[420px]">
             <img
               src={ZUUM_ASSETS.heroScooter}
               alt="Patinete elétrico ZUUM na Avenida Principal em frente à Praça da Matriz de Jaguaruana, CE"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain object-center"
               referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/85 via-zinc-950/20 to-transparent" />
