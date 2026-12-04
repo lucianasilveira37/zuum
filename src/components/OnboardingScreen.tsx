@@ -219,12 +219,7 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
             />
             <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/85 via-zinc-950/20 to-transparent" />
             <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8 text-white space-y-2">
-              <p className="text-xs font-medium text-lime-400">
-                Jaguaruana — CE · Praça da Matriz e Centro
-              </p>
-              <p className="text-lg sm:text-xl font-bold leading-snug">
-                Mobilidade elétrica pensada para conectar a Matriz, o comércio local e o campus do IFCE.
-              </p>
+            
             </div>
           </div>
 
